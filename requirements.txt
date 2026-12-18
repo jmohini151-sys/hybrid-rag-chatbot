@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+qdrant-client
+pypdf
+scikit-learn
+sentence-transformers
+python-dotenv
+requests
